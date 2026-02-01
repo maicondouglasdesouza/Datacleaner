@@ -1,0 +1,14 @@
+# Arquivos de dados (evita subir CSVs pesados)
+*.csv
+
+# Ambientes virtuais
+venv/
+.env
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+
+# Configurações de editores
+.vscode/
+.idea/
